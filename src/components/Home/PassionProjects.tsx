@@ -69,7 +69,7 @@ function PassionProjects() {
           links={[
             {
               label: 'github',
-              url: 'https://github.com/nnourr/plant-together',
+              url: 'https://github.com/nnourr/music-circle-react',
               icon: faGithub,
             },
             {
@@ -79,7 +79,7 @@ function PassionProjects() {
             },
             {
               label: 'website',
-              url: 'https://plant-together.nnourr.tech',
+              url: 'https://music-circle.nnourr.tech',
               icon: faGlobe,
             },
           ]}
